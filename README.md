@@ -1,5 +1,5 @@
 # IXORA
 
-Strona z polityką prywatności gry IXORA na Androida. Treść pojawi się tu wkrótce.
+Polityka prywatności gry IXORA na Androida: https://sliwaszymonjan.github.io/ixora-privacy/
 
-Privacy policy page for the Android game IXORA. Coming soon.
+Privacy policy of the Android game IXORA. The page is `index.html`.
